@@ -1,0 +1,200 @@
+const jsHot = document.querySelector('.hot')
+jsHot.addEventListener('click', () => {
+    const firstCover = document.querySelector('.cover')
+    firstCover.style.display = 'block';
+    document.querySelector('.cover2').style.display = 'none';
+    document.querySelector('.cover3').style.display = 'none';
+    document.querySelector('.cover4').style.display = 'none';
+    document.querySelector('.cover5').style.display = 'none';
+    document.querySelector('.cover6').style.display = 'none';
+    document.querySelector('.cover7').style.display = 'none';
+    document.querySelector('.cover8').style.display = 'none';
+    document.querySelector('.hot').style.borderBottom = 'solid yellow 2px';
+    document.querySelector('.mtn').style.border = 'none';
+    document.querySelector('.fun').style.border = 'none';
+    document.querySelector('.transport').style.border = 'none';
+    document.querySelector('.shop').style.border = 'none';
+    document.querySelector('.travel').style.border = 'none';
+    document.querySelector('.health').style.border = 'none';
+    document.querySelector('.finance').style.border = 'none';
+    
+
+})
+
+const jsMtn = document.querySelector('.mtn')
+jsMtn.addEventListener('click', () => {
+    const secondCover = document.querySelector('.cover2')
+    secondCover.style.display = 'block';
+    document.querySelector('.cover').style.display = 'none';
+    document.querySelector('.cover3').style.display = 'none';
+    document.querySelector('.cover4').style.display = 'none';
+    document.querySelector('.cover5').style.display = 'none';
+    document.querySelector('.cover6').style.display = 'none';
+    document.querySelector('.cover7').style.display = 'none';
+    document.querySelector('.cover8').style.display = 'none';
+    document.querySelector('.mtn').style.borderBottom = 'solid yellow 2px';
+    document.querySelector('.hot').style.border = 'none';
+    document.querySelector('.fun').style.border = 'none';
+    document.querySelector('.transport').style.border = 'none';
+    document.querySelector('.shop').style.border = 'none';
+    document.querySelector('.travel').style.border = 'none';
+    document.querySelector('.health').style.border = 'none';
+    document.querySelector('.finance').style.border = 'none';
+
+})
+
+const jsFun = document.querySelector('.fun') 
+jsFun.addEventListener('click', () => {
+    const thirdCover = document.querySelector('.cover3')
+    thirdCover.style.display = 'block';
+    document.querySelector('.cover2').style.display = 'none';
+    document.querySelector('.cover').style.display = 'none';
+    document.querySelector('.cover4').style.display = 'none';
+    document.querySelector('.cover5').style.display = 'none';
+    document.querySelector('.cover6').style.display = 'none';
+    document.querySelector('.cover7').style.display = 'none';
+    document.querySelector('.cover8').style.display = 'none';
+    document.querySelector('.fun').style.borderBottom = 'solid yellow 2px'
+    document.querySelector('.mtn').style.border = 'none';
+    document.querySelector('.hot').style.border = 'none';
+    document.querySelector('.transport').style.border = 'none';
+    document.querySelector('.shop').style.border = 'none';
+    document.querySelector('.travel').style.border = 'none';
+    document.querySelector('.health').style.border = 'none';
+    document.querySelector('.finance').style.border = 'none';
+
+});
+
+const jsTransport = document.querySelector('.transport') 
+jsTransport.addEventListener('click', () => {
+    const fourthCover = document.querySelector('.cover4')
+    fourthCover.style.display = 'block';
+    document.querySelector('.cover2').style.display = 'none';
+    document.querySelector('.cover').style.display = 'none'
+    document.querySelector('.cover3').style.display = 'none';
+    document.querySelector('.cover5').style.display = 'none';
+    document.querySelector('.cover6').style.display = 'none';
+    document.querySelector('.cover7').style.display = 'none';
+    document.querySelector('.cover8').style.display = 'none';
+    document.querySelector('.fun').style.borderBottom = 'none'
+    document.querySelector('.mtn').style.border = 'none';
+    document.querySelector('.hot').style.border = 'none';
+    document.querySelector('.transport').style.borderBottom = 'solid yellow 2px';
+    document.querySelector('.shop').style.border = 'none';
+    document.querySelector('.travel').style.border = 'none';
+    document.querySelector('.health').style.border = 'none';
+    document.querySelector('.finance').style.border = 'none';
+
+})
+
+const jsShop = document.querySelector('.shop') 
+jsShop.addEventListener('click', () => {
+    const fifthCover = document.querySelector('.cover5')
+    fifthCover.style.display = 'block';
+    document.querySelector('.cover2').style.display = 'none';
+    document.querySelector('.cover').style.display = 'none';
+    document.querySelector('.cover4').style.display = 'none';
+    document.querySelector('.cover3').style.display = 'none';
+    document.querySelector('.cover6').style.display = 'none';
+    document.querySelector('.cover7').style.display = 'none';
+    document.querySelector('.cover8').style.display = 'none';
+    document.querySelector('.fun').style.borderBottom = 'none'
+    document.querySelector('.mtn').style.border = 'none';
+    document.querySelector('.hot').style.border = 'none';
+    document.querySelector('.transport').style.border = 'none';
+    document.querySelector('.shop').style.borderBottom = 'solid yellow 2px';
+    document.querySelector('.travel').style.border = 'none';
+    document.querySelector('.health').style.border = 'none';
+    document.querySelector('.finance').style.border = 'none';
+
+})
+
+const jsTravel = document.querySelector('.travel') 
+jsTravel.addEventListener('click', () => {
+    const sixthCover = document.querySelector('.cover6')
+    sixthCover.style.display = 'block';
+    document.querySelector('.cover2').style.display = 'none';
+    document.querySelector('.cover').style.display = 'none';
+    document.querySelector('.cover4').style.display = 'none';
+    document.querySelector('.cover5').style.display = 'none';
+    document.querySelector('.cover3').style.display = 'none';
+    document.querySelector('.cover7').style.display = 'none';
+    document.querySelector('.cover8').style.display = 'none';
+    document.querySelector('.fun').style.borderBottom = 'none'
+    document.querySelector('.mtn').style.border = 'none';
+    document.querySelector('.hot').style.border = 'none';
+    document.querySelector('.transport').style.border = 'none';
+    document.querySelector('.shop').style.border = 'none';
+    document.querySelector('.travel').style.borderBottom = 'solid yellow 2px';
+    document.querySelector('.health').style.border = 'none';
+    document.querySelector('.finance').style.border = 'none';
+
+})
+
+const jsHealth = document.querySelector('.health') 
+jsHealth.addEventListener('click', () => {
+    const seventhCover = document.querySelector('.cover7')
+    seventhCover.style.display = 'block';
+    document.querySelector('.cover2').style.display = 'none';
+    document.querySelector('.cover').style.display = 'none';
+    document.querySelector('.cover4').style.display = 'none';
+    document.querySelector('.cover5').style.display = 'none';
+    document.querySelector('.cover6').style.display = 'none';
+    document.querySelector('.cover3').style.display = 'none';
+    document.querySelector('.cover8').style.display = 'none';
+    document.querySelector('.fun').style.borderBottom = 'none'
+    document.querySelector('.mtn').style.border = 'none';
+    document.querySelector('.hot').style.border = 'none';
+    document.querySelector('.transport').style.border = 'none';
+    document.querySelector('.shop').style.border = 'none';
+    document.querySelector('.travel').style.border = 'none';
+    document.querySelector('.health').style.borderBottom = 'solid yellow 2px';
+    document.querySelector('.finance').style.border = 'none';
+
+})
+
+const jsFinance = document.querySelector('.finance') 
+jsFinance.addEventListener('click', () => {
+    const seventhCover = document.querySelector('.cover8')
+    seventhCover.style.display = 'block';
+    document.querySelector('.cover2').style.display = 'none';
+    document.querySelector('.cover').style.display = 'none';
+    document.querySelector('.cover4').style.display = 'none';
+    document.querySelector('.cover5').style.display = 'none';
+    document.querySelector('.cover6').style.display = 'none';
+    document.querySelector('.cover7').style.display = 'none';
+    document.querySelector('.cover3').style.display = 'none';
+    document.querySelector('.fun').style.borderBottom = 'none'
+    document.querySelector('.mtn').style.border = 'none';
+    document.querySelector('.hot').style.border = 'none';
+    document.querySelector('.transport').style.border = 'none';
+    document.querySelector('.shop').style.border = 'none';
+    document.querySelector('.travel').style.border = 'none';
+    document.querySelector('.health').style.border = 'none';
+    document.querySelector('.finance').style.borderBottom = 'solid yellow 2px';
+
+});
+
+/*-------------refreshing the info --------------*/
+
+function getAirtime() {
+    let airtime = 0
+    airtime = Math.floor((Math.random()) * 1000)
+    document.querySelector('.airtime-amt')
+        .innerHTML = `N ${airtime}`
+}
+
+function getData() {
+    let data = 0
+    data = ((Math.random()) * 10).toFixed(2)
+    document.querySelector('.data-amt')
+        .innerHTML = `${data}GB`
+}
+
+
+document.querySelector('.js-refresh')
+    .addEventListener('click', () => {
+        getAirtime();
+        getData();
+    });
+
