@@ -197,4 +197,3 @@ document.querySelector('.js-refresh')
         getAirtime();
         getData();
     });
-
