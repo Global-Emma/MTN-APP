@@ -3,13 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="data.css">
+    <link rel="stylesheet" href="styles/data.css">
     <title>Buy Data</title>
 </head>
 <body>
-    <header>
-        Buy Data 
-    </header>
+    <a href="index.html" style="text-decoration: none">
+        <header>
+            Buy Data 
+        </header>
+    </a>
 
     <div class="self-others">
         <div class="self">
@@ -26,15 +28,44 @@
     </div>
 
     <div class="bundles-head">
-        <p>Favorites</p>
-        <p>Categories</p>
-        <p>Buy Again</p>
+        <p class="favorite">Favorites</p>
+        <p class="category" style="background: #fcd312;">Categories</p>
+        <p class="buy">Buy Again</p>
     </div>
 
-    <div class="bundles-grid">
+    <div class="favorite-bundles js-favorite-bundles">
+      <!-- <div class="favorite-bundles-flex">
+        <div class="offer">
+            <div class="offer-name">
+                <h3>Betamix Bundle Mini</h3>
+                <p>Get 40MB Data and 1 minute for N50 (Only on BetaGist)</p>
+            </div>
+            <a href="#">i</a>
+        </div>
+        <div class="offer-price">
+            <div class="validity">
+                <p>Validity</p>
+                <h3>1 day</h3>
+            </div>
+            <div class="price">
+                <p>Price</p>
+                <h3>N 50</h3>
+            </div>
+            <button>Buy Now</button>
+        </div>
+      </div> -->
+    </div>
+
+    <div class="buyagain-bundles js-buyagain">
+
+    </div>
+
+    <div class="category-bundles-grid js-category-bundles">
+      <a href="bundles.html" style="text-decoration: none;" onclick="bundlesFun()">
         <div>
             Data Bundles
         </div>
+      </a>
         <div>
             Data and Voice Bundles
         </div>
@@ -58,7 +89,7 @@
         </div>
     </div>
      
-    <fieldset>
+    <fieldset class="field">
         <legend>Broadband Bundles</legend>
         <div class="broadband">
         <div>
@@ -74,6 +105,6 @@
     </fieldset>
 
 
-    <script src="data.js"></script>
+    <script src="scripts/data.js" type="module"></script>
 </body>
 </html>

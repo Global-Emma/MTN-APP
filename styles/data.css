@@ -64,19 +64,31 @@ header{
     background:#27262b;
     margin: auto;
     border: none;
+    padding: 0px 5px
 }
 
 .bundles-head p{
     flex-grow: 1;
     color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     text-align: center;
-    height: 40px;
+    height: 30px;
     border: none;
     border-radius: 20px;
     line-height: 40px;
+    cursor: pointer;
 }
 
-.bundles-grid{
+.buyagain-bundles{
+    display: none;
+    margin-top: 20px;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.category-bundles-grid{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     margin: 20px 0px;
@@ -87,7 +99,7 @@ header{
 }
 
 
-.bundles-grid div{
+.category-bundles-grid div{
     width: 100%;
     height: 80px;
     border-radius: 20px;
@@ -124,7 +136,7 @@ fieldset .broadband{
     row-gap: 15px;
     column-gap: 20px;
     place-items: center;
-    margin-top: 10px;
+    margin-top: 0px;
     padding: 40px;
 }
 
@@ -145,24 +157,116 @@ fieldset .broadband{
 
 
 @media(max-width: 480px) {
-    .bundles-grid, fieldset .broadband{
+    .category-bundles-grid, fieldset .broadband{
         grid-template-columns: repeat(2, 1fr)
     }
 
 }
 
 @media(max-width: 340px) {
-    .bundles-grid, fieldset .broadband{
+    fieldset .broadband{
        display: flex;
        justify-content: center;
        align-items: center;
        gap: 20px;
        flex-direction: column;
     }
+
+    .category-bundles-grid{
+        grid-template-columns:repeat(1, 1fr)
+    }
 }
 
 @media(min-width: 650px) {
-    .bundles-grid, fieldset .broadband{
+    .category-bundles-grid, fieldset .broadband{
         grid-template-columns:repeat(4, 1fr)
     }
+}
+
+.favorite-bundles{
+    display: none;
+    max-width: 100%;
+    padding: 10px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.favorite-bundles-flex{
+    border-radius: 20px;
+    border: none;
+    background:#27262b;
+    padding: 10px;
+    margin: auto;
+    width: 85%
+}
+
+.offer{
+    display: flex;
+    color: #fff;
+    padding-right: 20px;
+    padding-top: 10px;
+    height: 70px;
+    border-bottom: 1px dotted #8f8d8d;
+}
+
+.offer-name{
+    flex-grow: 1;
+}
+
+.offer-name h3, p{
+    font-size: .8rem;
+}
+
+.offer a{
+    /* flex-grow: 1; */
+    text-align: center;
+    line-height: 20px;
+    text-decoration: none;
+    color: #000;
+    background: #fcd312;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    font-size: .8rem;
+    font-weight: bolder;
+}
+
+.offer-price{
+    display: flex;
+    height: 50px;
+    padding: 10px
+
+}
+
+.validity{
+    flex-grow: .1;
+    color: #fff
+}
+
+.price{
+    flex-grow: .5;
+    border-left: 1px solid #8f8d8d;
+    padding-left: 20px;
+    height: 40px;
+    color: #fff;
+}
+
+.price p, .validity p{
+    font-size: 1rem;
+    font-weight: lighter;
+}
+
+.price h3, .validity h3{
+    font-size: .9rem;
+    margin-top: 5px;
+}
+
+.offer-price button{
+    flex-grow: .5;
+    justify-items: right;
+    /* width: 40px; */
+    border: 2px #caa70b solid;
+    background: transparent;
+    border-radius: 30px;
 }
