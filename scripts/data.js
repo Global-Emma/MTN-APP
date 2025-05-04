@@ -42,7 +42,7 @@ document.querySelector('.buy')
 
 // ----------generating the buy-again bundles html------------
 
-let favoriteHtml = '';
+let buyAgainHtml = '';
 
 buyAgain.forEach((buy) => {
 
@@ -50,7 +50,7 @@ buyAgain.forEach((buy) => {
     const buyAgainBundle = getBundles(buyAgainProductId)
 
 
-    favoriteHtml += `
+    buyAgainHtml += `
                     <div class="favorite-bundles-flex">
                         <div class="offer">
                             <div class="offer-name">
@@ -75,4 +75,9 @@ buyAgain.forEach((buy) => {
 })
 
 document.querySelector('.js-buyagain')
-    .innerHTML = favoriteHtml 
+    .innerHTML = buyAgainHtml 
+
+// generating the HTML of the favorite bundles
+
+let favoriteHtml;
+

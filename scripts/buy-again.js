@@ -23,7 +23,7 @@ function loadFromStorage() {
 
 export function addToBuy(productId) {
     let similarBuyAgain;
-
+ 
     buyAgain.forEach((buy) => {
         if (buy.productId === productId){
             similarBuyAgain = buy

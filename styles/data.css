@@ -201,6 +201,15 @@ fieldset .broadband{
     width: 85%
 }
 
+.favorite-bundles-main{
+    border-radius: 20px;
+    border: none;
+    background: pink;
+    padding: 0px 20px;
+    margin: auto;
+    width: 90%
+}
+
 .offer{
     display: flex;
     color: #fff;
@@ -208,6 +217,14 @@ fieldset .broadband{
     padding-top: 10px;
     height: 70px;
     border-bottom: 1px dotted #8f8d8d;
+}
+
+.favorite-offer{
+    display: flex;
+    color: #000;
+    padding-right: 20px;
+    padding-top: 10px;
+    height: 70px;
 }
 
 .offer-name{
@@ -236,6 +253,13 @@ fieldset .broadband{
     display: flex;
     height: 50px;
     padding: 10px
+
+}
+
+.favorite-offer-price{
+    display: flex;
+    height: 50px;
+    border: none;
 
 }
 
@@ -269,4 +293,13 @@ fieldset .broadband{
     border: 2px #caa70b solid;
     background: transparent;
     border-radius: 30px;
+}
+
+#buy-but{
+    justify-items: right;
+    background: transparent;
+    border-radius: 30px;
+    border: none;
+    font-size: .8rem;
+    font-weight: 400
 }

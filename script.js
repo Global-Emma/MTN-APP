@@ -197,3 +197,45 @@ document.querySelector('.js-refresh')
         getAirtime();
         getData();
     });
+
+
+    // making the footer style
+
+document.querySelector('.js-home').addEventListener('click', () => {
+    document.querySelector('.fa-house').style.color = '#fcd312'
+})
+
+document.querySelector('.js-play').addEventListener('click', () => {
+    document.querySelector('.fa-play').style.color = '#fcd312';
+    document.querySelector('.play-para').style.color = '#fcd312';
+    document.querySelector('.fa-house').style.color = '#5f5f5f';
+    document.querySelector('#home-para').style.color = '#5f5f5f';
+    document.querySelector('.fa-circle-question').style.color = '#5f5f5f';
+    document.querySelector('.help-para').style.color = '#5f5f5f';
+    document.querySelector('.fa-ellipsis').style.color = '#5f5f5f';
+    document.querySelector('.more-para').style.color = '#5f5f5f';
+    
+})
+
+document.querySelector('.js-help').addEventListener('click', () => {
+    document.querySelector('.fa-circle-question').style.color = '#fcd312';
+    document.querySelector('.help-para').style.color = '#fcd312';
+    document.querySelector('.fa-play').style.color = '#5f5f5f';
+    document.querySelector('.play-para').style.color = '#5f5f5f';
+    document.querySelector('.fa-house').style.color = '#5f5f5f';
+    document.querySelector('#home-para').style.color = '#5f5f5f';
+    document.querySelector('.fa-ellipsis').style.color = '#5f5f5f';
+    document.querySelector('.more-para').style.color = '#5f5f5f';
+})
+
+document.querySelector('.js-more').addEventListener('click', () => {
+    document.querySelector('.fa-ellipsis').style.color = '#fcd312';
+    document.querySelector('.more-para').style.color = '#fcd312';
+    document.querySelector('.fa-circle-question').style.color = '#5f5f5f';
+    document.querySelector('.help-para').style.color = '#5f5f5f';
+    document.querySelector('.fa-play').style.color = '#5f5f5f';
+    document.querySelector('.play-para').style.color = '#5f5f5f';
+    document.querySelector('.fa-house').style.color = '#5f5f5f';
+    document.querySelector('#home-para').style.color = '#5f5f5f';
+    
+})
