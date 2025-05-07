@@ -241,7 +241,7 @@ header{
     
 }
 
-.market-head button:active{
+.market-head button:focus{
     color: yellow;
 }
 
