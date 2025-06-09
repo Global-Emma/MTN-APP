@@ -102,8 +102,11 @@ header{
     text-align: center;
     margin: 10px 0px;
     color: #b3b3b3;
-    cursor: pointer
-    
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px
 }
 
 .acct-info{
@@ -168,12 +171,22 @@ header{
     font-size: .8rem;
 }
 
+.view-ref{
+    text-decoration: none !important
+}
+
 .info-bottom{
     color: #000;
     padding: 8px;
     text-align: center;
     background: #8d8d8d;
     border-radius: 0px 0px 20px 20px;
+    border: none;
+}
+
+.info-bottom:active{
+    color: #0000001e;
+
 }
 
 .icons{

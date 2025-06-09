@@ -1,9 +1,26 @@
-import {bundles, weeklyPlan, monthlyPlan} from './bundles.js'
+import {bundles, weeklyPlan, monthlyPlan, getBundles} from './bundles.js'
 import { addToBuy } from './buy-again.js';
+import { buyAgain } from './buy-again.js';
 
+export let airOut = 0;
+let air = 0;
+function bundlesBuy(buyAgainProductId) {
+        airOut = 0;
+            for (let i = 0; i < buyAgain.length; i++){
+                const buy = buyAgain[i]
+                const buyAgainProductId = buy.productId;
+            
+                const buyBundle = getBundles(buyAgainProductId);
+                airOut += buyBundle.price
+            }
 
+            airOut = airOut
+            console.log(airOut)
+            return airOut;
+}
+console.log(airOut);
+console.log(air);
 // Display bundles on click
-
 const dailyBundles = document.querySelector('.js-bundles')
 const weeklyBundles = document.querySelector('.js-weekly-bundles')
 const monthlyBundles = document.querySelector('.js-weekly-bundles')
@@ -50,8 +67,9 @@ document.querySelector('.js-bundles')
         const buy = buyNow[i]
         buy.addEventListener('click', () => {
             const productId = buy.dataset.productId;
-            console.log(productId)
-            addToBuy(productId)
+            console.log(productId);
+            addToBuy(productId);
+            bundlesBuy(productId);
         })
     }
             
@@ -97,7 +115,8 @@ weeklyPlan.forEach((bundle) => {
         buy.addEventListener('click', () => {
             const productId = buy.dataset.productId;
             console.log(productId)
-            addToBuy(productId)
+            addToBuy(productId);
+            bundlesBuy(productId);
         })
     }
             
@@ -144,7 +163,8 @@ function displayMonthlyBundles() {
         buy.addEventListener('click', () => {
             const productId = buy.dataset.productId;
             console.log(productId)
-            addToBuy(productId)
+            addToBuy(productId);
+            bundlesBuy(productId);
         })
     }
             
@@ -172,8 +192,3 @@ monthlyBundlesBtn.addEventListener('click', () => {
     weeklyBundlesBtn.style.borderBottom = 'none'
     dailyBundlesBtn.style.borderBottom = 'none'
 })
-
-
-
-
-

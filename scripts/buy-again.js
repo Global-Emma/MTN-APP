@@ -34,7 +34,9 @@ export function addToBuy(productId) {
         buyAgain.push({
             productId: productId
         })
-    }else {
+    } else if(buyAgain.length >= 20) {
+        console.log('then')
+    } else {
         buyAgain.push({
             productId: productId
         })
@@ -44,3 +46,23 @@ export function addToBuy(productId) {
     console.log(buyAgain);
 }
 
+
+function saveToStorageTwo() {
+    localStorage.setItem('airtimeInput', JSON.stringify(airtimeInput))
+}
+export function loadFromStorageTwo() {
+    airtimeInput = JSON.parse(localStorage.getItem('airtimeInput'))
+}
+loadFromStorageTwo
+export let airtimeInput = 0;
+if(!airtimeInput){
+    airtimeInput = 0
+}
+export function collectAirtime() {
+        const inputvalue = (document.querySelector('.js-input').value);
+        airtimeInput += Number(inputvalue);
+        document.querySelector('.js-input').value = 0
+        console.log(airtimeInput);
+        saveToStorageTwo()
+        return airtimeInput;
+}

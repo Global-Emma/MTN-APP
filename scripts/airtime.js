@@ -1,4 +1,6 @@
-const inputField = Number(document.querySelector('.js-input').value);
+import { collectAirtime, airtimeInput } from "./buy-again.js";
+
+// const inputField = Number(document.querySelector('.js-input').value);
 const airtimeButton = document.querySelector('.js-buy');
 
 let message = 0
@@ -16,9 +18,14 @@ function collectInput() {
     }
 }
 
-function checkInput(event) {
+
+document.querySelector('.js-input').addEventListener('keyup', (event) => {
+    checkInput(event)
+})
+
+ function checkInput(event) {
     if(event.key) {
-        collectInput()
+        collectInput();
     }
 }
 
@@ -109,5 +116,8 @@ function checkInput(event) {
             document.querySelector('.display').innerHTML = 'Hey There! Please enter an amount between N50 and N150,000.'
         }
     })
-
-
+document.querySelector('.js-buy').addEventListener('click', () => {
+    collectAirtime()
+   collectInput();
+   console.log(airtimeInput)
+});

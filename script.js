@@ -1,3 +1,8 @@
+
+import {airtimeInput, buyAgain, loadFromStorageTwo } from './scripts/buy-again.js'
+import { getBundles } from './scripts/bundles.js'
+// making the first cover visible on load  
+
 const jsHot = document.querySelector('.hot')
 jsHot.addEventListener('click', () => {
     const firstCover = document.querySelector('.cover')
@@ -177,26 +182,42 @@ jsFinance.addEventListener('click', () => {
 
 /*-------------refreshing the info --------------*/
 
-function getAirtime() {
-    let airtime = 0
-    airtime = Math.floor((Math.random()) * 1000)
-    document.querySelector('.airtime-amt')
-        .innerHTML = `N ${airtime}`
-}
+    // Get the databundle
 
-function getData() {
-    let data = 0
-    data = ((Math.random()) * 10).toFixed(2)
-    document.querySelector('.data-amt')
-        .innerHTML = `${data}GB`
-}
+            let airOut = 0;
+            for (let i = 0; i < buyAgain.length; i++){
+                const buy = buyAgain[i]
+                const buyAgainProductId = buy.productId;
+            
+                const buyBundle = getBundles(buyAgainProductId);
+                airOut += buyBundle.price
+            }
+            
 
+        // Differentiate GB from MB
 
-document.querySelector('.js-refresh')
-    .addEventListener('click', () => {
-        getAirtime();
-        getData();
-    });
+            let ht = ''
+            if (airOut >= 1000) {
+                ht = 'GB'
+            } else{ht = 'MB'}
+
+            if (ht === 'GB') {
+                airOut = (airOut/ 1000).toFixed(2)
+            }
+
+            let dataHTML = `${airOut} ${ht}`
+
+        // making the airtime and data interactive
+
+        loadFromStorageTwo();
+
+        document.querySelector('.airtime-amt')
+        .innerHTML = `N ${airtimeInput}`
+  
+        document.querySelector('.data-amt')
+        .innerHTML = dataHTML
+    
+    
 
 
     // making the footer style
