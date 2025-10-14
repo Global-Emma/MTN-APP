@@ -1,4 +1,4 @@
-import { collectAirtime, airtimeInput } from "./buy-again.js";
+import { collectAirtime } from "./buy-again.js";
 
 // const inputField = Number(document.querySelector('.js-input').value);
 const airtimeButton = document.querySelector('.js-buy');
@@ -117,7 +117,6 @@ document.querySelector('.js-input').addEventListener('keyup', (event) => {
         }
     })
 document.querySelector('.js-buy').addEventListener('click', () => {
-    collectAirtime()
-   collectInput();
-   console.log(airtimeInput)
+    collectAirtime();
+    collectInput()
 });

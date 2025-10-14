@@ -13,10 +13,23 @@ header{
     width: 100%;
     height: 50px;
     background: #000;
-    text-align: center;
+    display: flex;
+    align-items: center;
     color: #fff;
     line-height: 50px;
     font-weight: 500;
+    padding: 0px 5px;
+}
+
+header p{
+    flex-grow: 1;
+    text-align: start
+}
+
+header a{
+    flex-grow: 1;
+    text-align: start;
+    color: #fff
 }
 
 .self-others{

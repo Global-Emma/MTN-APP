@@ -1,5 +1,5 @@
 
-import {airtimeInput, buyAgain, loadFromStorageTwo } from './scripts/buy-again.js'
+import {airtimeInput, dataBalance, loadFromStorageDataBalance, loadFromStorageTwo } from './scripts/buy-again.js'
 import { getBundles } from './scripts/bundles.js'
 // making the first cover visible on load  
 
@@ -182,30 +182,23 @@ jsFinance.addEventListener('click', () => {
 
 /*-------------refreshing the info --------------*/
 
-    // Get the databundle
-
-            let airOut = 0;
-            for (let i = 0; i < buyAgain.length; i++){
-                const buy = buyAgain[i]
-                const buyAgainProductId = buy.productId;
-            
-                const buyBundle = getBundles(buyAgainProductId);
-                airOut += buyBundle.price
-            }
+    // Get the databundles
+    loadFromStorageDataBalance()
             
 
         // Differentiate GB from MB
 
+        let gbData = dataBalance
             let ht = ''
-            if (airOut >= 1000) {
+            if (gbData >= 1000) {
                 ht = 'GB'
             } else{ht = 'MB'}
 
             if (ht === 'GB') {
-                airOut = (airOut/ 1000).toFixed(2)
+                gbData = (dataBalance/ 1000).toFixed(2)
             }
 
-            let dataHTML = `${airOut} ${ht}`
+            let dataHTML = `${gbData} ${ht}`
 
         // making the airtime and data interactive
 
@@ -216,9 +209,6 @@ jsFinance.addEventListener('click', () => {
   
         document.querySelector('.data-amt')
         .innerHTML = dataHTML
-    
-    
-
 
     // making the footer style
 
