@@ -10,14 +10,27 @@ body{
 }
 
 
+
 header{
     width: 100%;
     height: 50px;
     background: #000;
-    text-align: center;
+    display: flex;
+    align-items: center;
     color: #fff;
     line-height: 50px;
     font-weight: 500;
+    padding: 0px 5px;
+}
+
+header p{
+    flex-grow: 1;
+    text-align: center;
+}
+
+header a{
+    text-align: start;
+    color: #fff
 }
 
 .name{
@@ -214,7 +227,8 @@ legend{
     background: transparent;
     font-size: .8rem;
     font-weight: bolder;
-    color: #daae02
+    color: #daae02;
+    cursor: pointer;
 }
 
 
@@ -347,5 +361,6 @@ legend{
     border: none;
     border-radius: 20px;
     font-size: .8rem;
-    font-weight: 600
+    font-weight: 600;
+    cursor: pointer;
 }

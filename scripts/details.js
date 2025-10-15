@@ -1,5 +1,7 @@
-import { buyAgain, airtimeInput, loadFromStorageTwo } from "./buy-again.js";
+import { dataBalance, airtimeInput, loadFromStorageTwo, loadFromStorageDataBalance, buyAgain } from "./buy-again.js";
 import { getBundles } from "./bundles.js";
+import dayjs from 'https://unpkg.com/dayjs@1.11.10/esm/index.js'
+
 
 const dataButton = document.querySelector('.js-data-body')
 const airtimeButton = document.querySelector('.js-airtime')
@@ -35,28 +37,21 @@ balanceButton.addEventListener('click', () => {
 const bonus = document.querySelector('.js-bonus-quant')
     .innerHTML
     // Get the databundle
-            let airOut = 0;
-            for (let i = 0; i < buyAgain.length; i++){
-                const buy = buyAgain[i]
-                const buyAgainProductId = buy.productId;
+            loadFromStorageDataBalance()
+                    // Differentiate GB from MB
             
-                const buyBundle = getBundles(buyAgainProductId);
-                airOut += buyBundle.price
-            }
-
-        // Differentiate GB from MB
+                    let gbData = dataBalance
+                        let ht = ''
+                        if (gbData >= 1000) {
+                            ht = 'GB'
+                        } else{ht = 'MB'}
             
-            let ht = ''
-            if (airOut >= 1000) {
-                ht = 'GB'
-            } else{ht = 'MB'}
+                        if (ht === 'GB') {
+                            gbData = (dataBalance/ 1000).toFixed(2)
+                        }
 
-            if (ht === 'GB') {
-                airOut = (airOut/ 1000).toFixed(2)
-            }
-
-            let dataHTML = `${airOut} ${ht}`
-            let dataHtmlTotal = `${Number(airOut) + Number(bonus) } ${ht}`
+            let dataHTML = `${gbData} ${ht}`
+            let dataHtmlTotal = `${Number(gbData) + Number(bonus) } ${ht}`
 
 
 document.querySelector('.data-amt') 
@@ -68,10 +63,17 @@ document.querySelector('.js-data')
     
 document.querySelector('.js-data-tot')
     .innerHTML = `Total: <span>${dataHtmlTotal }</span>`
-    
+
+document.querySelector('.data-plan')
+    .innerHTML = buyAgain[0].productId
+
+document.querySelector('.data-exp')
+    .innerHTML = buyAgain[0] ? `Exp ${dayjs().add(getBundles(buyAgain[0].productId).validity, 'day').format('DD MMMM YYYY')}` : 'No Active Data Plan'
+
+document.querySelector('.bonus-exp')
+    .innerHTML = buyAgain[0] ? `Exp ${dayjs().add(getBundles(buyAgain[0].productId).validity, 'day').format('DD MMMM YYYY')}` : 'No Active Data Plan'
 // making the airtime interactive
     loadFromStorageTwo();
-    console.log(airtimeInput);
 
     document.querySelector('.air-bal')
         .innerHTML = `&#8358;${airtimeInput}`

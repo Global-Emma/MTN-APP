@@ -184,8 +184,6 @@ jsFinance.addEventListener('click', () => {
 
     // Get the databundles
     loadFromStorageDataBalance()
-            
-
         // Differentiate GB from MB
 
         let gbData = dataBalance

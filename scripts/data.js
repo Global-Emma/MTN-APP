@@ -62,7 +62,7 @@ buyAgain.forEach((buy) => {
                         <div class="offer-price">
                             <div class="validity">
                                 <p>Validity</p>
-                                <h3>${buyAgainBundle.validity}</h3>
+                                <h3>${buyAgainBundle.validity} days</h3>
                             </div>
                             <div class="price">
                                 <p>Price</p>

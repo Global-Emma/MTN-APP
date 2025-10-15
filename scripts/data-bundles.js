@@ -27,7 +27,7 @@ bundles.forEach((bundle) => {
                         <div class="offer-price">
                             <div class="validity">
                                 <p>Validity</p>
-                                <h3>${bundle.validity}</h3>
+                                <h3>${bundle.validity} day</h3>
                             </div>
                             <div class="price">
                                 <p>Price</p>
@@ -75,7 +75,7 @@ weeklyPlan.forEach((bundle) => {
                         <div class="offer-price">
                             <div class="validity">
                                 <p>Validity</p>
-                                <h3>${bundle.validity}</h3>
+                                <h3>${bundle.validity} days</h3>
                             </div>
                             <div class="price">
                                 <p>Price</p>
@@ -122,7 +122,7 @@ function displayMonthlyBundles() {
                             <div class="offer-price">
                                 <div class="validity">
                                     <p>Validity</p>
-                                    <h3>${bundle.validity}</h3>
+                                    <h3>${bundle.validity} days</h3>
                                 </div>
                                 <div class="price">
                                     <p>Price</p>
